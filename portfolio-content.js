@@ -674,7 +674,7 @@ window.portfolioContent = {
         },
         {
           "type": "text",
-          "text": "The Mentor Launchpad turns scattered onboarding documents into a guided local application. It gives learners a consistent path through three modules, saves their progress and quiz attempts, checks answers server-side, and provides visible completion feedback through a congratulations screen and printable sample certificate."
+          "text": "The Mentor Launchpad turns scattered onboarding documents into a guided local application. It gives learners a consistent path through three modules, saves their progress and quiz attempts, checks answers server-side, and provides visible completion feedback through a congratulations screen and printable sample certificate. The prototype gives mentors one place to work through the three modules, complete practice tasks, and check their understanding. I included quizzes because my class required me to demonstrate how the backend could score answers and save quiz attempts between sessions. If UOS wanted to develop the product, I would remove the quizzes because they feel like more assessment than this type of onboarding needs. I would also add an administrator dashboard so administrators could monitor each mentor’s progress and completion."
         },
         {
           "type": "text",
