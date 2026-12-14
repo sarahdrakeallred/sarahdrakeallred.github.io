@@ -634,8 +634,8 @@ window.portfolioContent = {
         },
         {
           "type": "image",
-          "src": "assets/web/mentor-launchpad-dashboard-complete.png",
-          "alt": "Completed Mentor Launchpad dashboard showing all three modules complete and a certificate ready",
+          "src": "assets/web/mentor-launchpad-dashboard-progress.png",
+          "alt": "Mentor Launchpad dashboard showing two of three modules complete and the email signature module marked next up",
           "caption": "Making progress visible"
         },
         {
