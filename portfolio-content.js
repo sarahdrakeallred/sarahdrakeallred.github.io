@@ -521,6 +521,180 @@ window.portfolioContent = {
       ]
     },
     {
+      "kicker": "06 / Application development",
+      "tags": [
+        "E-learning development",
+        "Node.js",
+        "Database integration",
+        "Persistent progress",
+        "AI-assisted development"
+      ],
+      "id": "mentor",
+      "title": "From self-guided documents to a guided mentor onboarding experience",
+      "subtitle": "Utah Online School Mentor Launchpad",
+      "lede": "For my intermediate e-learning development class, I created Mentor Launchpad, a browser-based prototype for a more guided and consistent UOS mentor onboarding experience. I began with one lesson that loaded content from a JSON file and tracked progress only during the current session. I then expanded my prototype to include three lessons and a Node.js and Express backend with a SQLite database to save progress and quiz attempts.",
+      "content": [
+        {
+          "type": "text",
+          "text": "For my intermediate e-learning development class, I created Mentor Launchpad, a browser-based prototype for a more guided and consistent UOS mentor onboarding experience. I began with one lesson that loaded content from a JSON file and tracked progress only during the current session. I then expanded my prototype to include three lessons and a Node.js and Express backend with a SQLite database to save progress and quiz attempts."
+        },
+        {
+          "type": "text",
+          "text": "The problem: The mentor onboarding training I was responding to consisted of Google Drive documents that mentors worked through on their own. I saw an opportunity to create a more consistent experience that guides mentors through the material and makes their progress and completion visible."
+        },
+        {
+          "type": "text",
+          "text": "The solution: I developed my first version into a three-module prototype with a Node.js and Express backend and a SQLite database. It saves progress and quiz attempts, and checks answers on the server. Mentors complete the practice tasks and pass each quiz with at least 4 out of 5 to finish the training and access a printable sample certificate."
+        },
+        {
+          "type": "text",
+          "text": "My role: I expanded the original one-lesson prototype, updated the project requirements, and created C4 diagrams to plan how the front end, server, database, and file storage would work together. I used GitHub for version control and used AI in VS Code to help build and revise the code, then tested the app’s sign-in, lessons, quizzes, saved progress, and completion features."
+        },
+        {
+          "type": "text",
+          "text": "Skills demonstrated: E-learning design, requirements development, C4 system modeling, API and database integration, persistent progress tracking, server-side quiz scoring, AI-assisted development, and testing."
+        },
+        {
+          "type": "text",
+          "text": "How I approached the project"
+        },
+        {
+          "type": "text",
+          "text": "Original wireframe: I sketched Mentor Launchpad as a single structured lesson, with the dashboard showing sections viewed and quiz activity. Progress was limited to the current browser session. This wireframe helped me explore the learner flow before I expanded the project."
+        },
+        {
+          "type": "image",
+          "src": "assets/web/mentor-launchpad-first-version.png",
+          "alt": "Original Mentor Launchpad wireframe showing a single lesson dashboard and current-session progress",
+          "caption": "Original wireframe"
+        },
+        {
+          "type": "text",
+          "text": "Initial project ticket: I kept the first project scope deliberately small: build one email-signature lesson, load its content from a JSON file, and track progress in the current session. The ticket also gave me a concrete opportunity to practice building a browser-based learning experience and using GitHub."
+        },
+        {
+          "type": "image",
+          "src": "assets/web/mentor-launchpad-initial-ticket.png",
+          "alt": "Initial project ticket describing the one-lesson browser prototype and JSON-based lesson content",
+          "caption": "Initial project ticket"
+        },
+        {
+          "type": "text",
+          "text": "Expanded project ticket: After completing the first version, I rewrote the project scope for the next stage. I added all three lessons, persistent progress and quiz attempts, and server-side answer checking so the answer key would not be sent to the browser."
+        },
+        {
+          "type": "image",
+          "src": "assets/web/mentor-launchpad-expanded-ticket.png",
+          "alt": "Expanded project ticket describing three lesson modules, a backend, persistent progress, and server-side quiz checking",
+          "caption": "Expanded project ticket"
+        },
+        {
+          "type": "text",
+          "text": "Planning the system: Before expanding the prototype, I mapped how the browser, Express server, SQLite database, and local file storage would work together. The component diagram helped me define each part’s responsibility and trace how lesson content, progress, and quiz attempts would move through the system."
+        },
+        {
+          "type": "image",
+          "src": "assets/web/mentor-launchpad-component-diagram.png",
+          "alt": "Component diagram mapping the Mentor Launchpad browser front end, Express server, SQLite database, and local file storage",
+          "caption": "Planning the system"
+        },
+        {
+          "type": "text",
+          "text": "Building in VS Code: I organized and edited the project files in VS Code, used AI to help develop and revise the code, and ran the Express server in the integrated terminal. Keeping the running app and its files close at hand helped me iterate on the learner experience while developing the supporting system."
+        },
+        {
+          "type": "image",
+          "src": "assets/web/mentor-launchpad-vscode.png",
+          "alt": "VS Code workspace showing Mentor Launchpad project files alongside the running application",
+          "caption": "Building in VS Code"
+        },
+        {
+          "type": "text",
+          "text": "Checking saved data: I tested the learner flows, then opened the SQLite database to verify that the app was saving quiz attempts and lesson progress—not just displaying progress in the browser. The Viewer shows the quiz-attempt records and the lesson-progress table I checked during testing."
+        },
+        {
+          "type": "image",
+          "src": "assets/web/mentor-launchpad-sqlite-viewer.png",
+          "alt": "SQLite Viewer showing the quiz_attempts records and mentor_lesson_progress table in the Mentor Launchpad demo database",
+          "caption": "Checking saved data"
+        },
+        {
+          "type": "text",
+          "text": "Entering the mentor portal: The sign-in screen gives the prototype a clear, branded starting point and makes the demo path easy to understand. It uses a demo account and is not connected to UOS accounts or real mentor information."
+        },
+        {
+          "type": "image",
+          "src": "assets/web/mentor-launchpad-sign-in.png",
+          "alt": "Mentor Launchpad sign-in screen with a welcome message and demo mentor sign-in fields",
+          "caption": "Entering the mentor portal"
+        },
+        {
+          "type": "text",
+          "text": "Making progress visible: The expanded dashboard brings the three modules together and shows which lessons, practice tasks, and quizzes are complete. Mentors can see their progress at a glance and return to review the learning materials."
+        },
+        {
+          "type": "image",
+          "src": "assets/web/mentor-launchpad-dashboard-complete.png",
+          "alt": "Completed Mentor Launchpad dashboard showing all three modules complete and a certificate ready",
+          "caption": "Making progress visible"
+        },
+        {
+          "type": "text",
+          "text": "Guiding learners through a lesson: Each lesson is organized into clear sections with visible progress and a practice checklist. Completing the practice steps unlocks the quiz, connecting the lesson content to an action mentors can apply."
+        },
+        {
+          "type": "image",
+          "src": "assets/web/mentor-launchpad-lesson.png",
+          "alt": "Mentor Expectations lesson with section navigation, lesson content, and a practice task checklist",
+          "caption": "Guiding learners through a lesson"
+        },
+        {
+          "type": "text",
+          "text": "Checking understanding: Each module ends with a five-question quiz, and mentors need at least four correct answers to pass. The interface communicates the passing threshold and question progress as learners work through the assessment."
+        },
+        {
+          "type": "image",
+          "src": "assets/web/mentor-launchpad-quiz.png",
+          "alt": "Mentor Launchpad quiz showing the passing score requirement, question progress, and answer choices",
+          "caption": "Checking understanding"
+        },
+        {
+          "type": "text",
+          "text": "Recognizing completion: After all three modules are complete and each quiz is passed, the dashboard confirms training completion and makes a printable sample certificate available. The certificate is part of the demo prototype, not an official UOS credential."
+        },
+        {
+          "type": "image",
+          "src": "assets/web/mentor-launchpad-certificate.png",
+          "alt": "Mentor Launchpad completion page with a printable sample certificate for Demo Mentor",
+          "caption": "Recognizing completion"
+        },
+        {
+          "type": "text",
+          "text": "The final solution"
+        },
+        {
+          "type": "text",
+          "text": "The Mentor Launchpad turns scattered onboarding documents into a guided local application. It gives learners a consistent path through three modules, saves their progress and quiz attempts, checks answers server-side, and provides visible completion feedback through a congratulations screen and printable sample certificate."
+        },
+        {
+          "type": "text",
+          "text": "Design lessons learned"
+        },
+        {
+          "type": "text",
+          "text": "Requirements and architecture make implementation more manageable. Clarifying learner needs and mapping system responsibilities before writing code reduced ambiguity and made later testing and revision more focused."
+        },
+        {
+          "type": "text",
+          "text": "Learning design and technical design are connected. Progress indicators, return navigation, quiz feedback, and completion states shape the learner experience, but they also require deliberate API and database decisions behind the interface."
+        },
+        {
+          "type": "text",
+          "text": "AI-assisted development is stronger when paired with testing and design judgment. AI helped me build and revise code efficiently, while requirements, architecture planning, and hands-on testing helped me verify that the result served the intended learner and project goals."
+        }
+      ]
+    },
+    {
       "kicker": "05 / Interface design",
       "tags": [
         "UI/UX",

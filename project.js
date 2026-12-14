@@ -35,6 +35,10 @@ const projectIntroVisuals = {
   uos: {
     src: "assets/web/image34.jpg",
     alt: "Utah Online School redesigned calendar page"
+  },
+  mentor: {
+    src: "assets/web/mentor-launchpad-dashboard.png",
+    alt: "Mentor Launchpad dashboard showing saved progress through the three onboarding modules"
   }
 };
 const hasStandaloneHero = Boolean(projectIntroVisuals[project.id]);
@@ -112,6 +116,27 @@ const count = document.querySelector("#projectCarouselCount");
 let currentIndex = 0;
 
 function renderSlide(nextIndex) {
+  if (!slides.length) {
+    document.querySelector("#projectProcessCarousel").hidden = true;
+    stepHeading.hidden = true;
+    const processText = document.querySelector("#projectProcessText");
+    const textItems = processItems.filter((item) => item.type === "text");
+    processText.hidden = false;
+    textItems.forEach((item) => {
+      const paragraph = document.createElement("p");
+      const separator = item.text.indexOf(":");
+      if (separator > 0) {
+        const lead = document.createElement("strong");
+        lead.textContent = item.text.slice(0, separator + 1);
+        paragraph.append(lead, document.createTextNode(item.text.slice(separator + 1)));
+      } else {
+        paragraph.textContent = item.text;
+      }
+      processText.appendChild(paragraph);
+    });
+    return;
+  }
+  document.querySelector("#projectProcessCarousel").hidden = false;
   currentIndex = (nextIndex + slides.length) % slides.length;
   const current = slides[currentIndex];
   const isVideo = current.type === "video";
