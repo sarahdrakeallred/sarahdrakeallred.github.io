@@ -187,12 +187,16 @@ function renderExtendedSections() {
   const finalSolutionItems = finalSolutionHeadingIndex >= 0
     ? contentItems.slice(finalSolutionHeadingIndex + 1, lessonsHeadingIndex >= 0 ? lessonsHeadingIndex : contentItems.length)
     : [];
-  const finalSolutionParagraph = finalSolutionItems.find((item) => item.type === "text");
+  const finalSolutionParagraphs = finalSolutionItems.filter((item) => item.type === "text");
   const finalSolutionLinkItem = finalSolutionItems.find((item) => item.type === "link");
 
-  if (finalSolutionParagraph || finalSolutionLinkItem) {
+  if (finalSolutionParagraphs.length || finalSolutionLinkItem) {
     finalSolution.hidden = false;
-    finalSolutionText.textContent = finalSolutionParagraph?.text || "";
+    finalSolutionParagraphs.forEach((item) => {
+      const paragraph = document.createElement("p");
+      paragraph.textContent = item.text;
+      finalSolutionText.appendChild(paragraph);
+    });
     if (finalSolutionLinkItem) {
       finalSolutionLink.hidden = false;
       finalSolutionLink.href = finalSolutionLinkItem.href;
